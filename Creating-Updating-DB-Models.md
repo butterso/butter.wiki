@@ -1,5 +1,3 @@
-## Creating/Updating DB Models
-
 Whenever you make changes to a model, the database needs to be kept in sync.
 
 ```bash
