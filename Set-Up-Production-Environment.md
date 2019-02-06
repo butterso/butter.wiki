@@ -48,4 +48,4 @@ export SSL_CERTIFICATE_KEY=/etc/nginx/certs/letsencrypt/name.key
 
 8. Run deploy script `bash scripts/deploy-aws-ecs.sh` ([update RDS's security group](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_SettingUp.html#CHAP_SettingUp.SecurityGroup) to accept inbound TCP connections from ECS's security group)
 
-If all went as planned, you can navigate to the running site. (Also, need to open up ECS security group to listen for HTTPS.)
+If all went as planned, you can [navigate to the running site](https://wilbur.app). (Also, need to open up ECS security group to listen for HTTPS.)
