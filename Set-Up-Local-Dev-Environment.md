@@ -1,5 +1,3 @@
-## Set Up Local Dev Environment
-
 Install tools and dependencies (via [homebrew](https://brew.sh/)):
 
 ```bash
