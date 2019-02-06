@@ -1,5 +1,3 @@
-## Set Up Production Environment
-
 1. Create RDS Postgres instance
 
 2. Add production environment variables to `.env`:
