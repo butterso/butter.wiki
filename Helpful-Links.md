@@ -5,7 +5,6 @@ Docker & ECS:
 
 Django REST Framework:
 
--   [Django OAuth Toolkit with Django REST Framework Tutorial](https://django-oauth-toolkit.readthedocs.io/en/latest/rest-framework/rest-framework.html)
 -   [dry-rest-permissions](https://github.com/dbkaplan/dry-rest-permissions)
 -   [ngrok and webhooks](https://hackernoon.com/handling-webhooks-using-django-and-ngrok-b7ff27a6fd47)
 
