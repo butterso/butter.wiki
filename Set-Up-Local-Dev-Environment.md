@@ -17,13 +17,13 @@ Add environment variables:
 ```bash
 # DJANGO APP KEYS
 
-export DJ_ENV=dev
-export DJ_DB_NAME=wilbur # database you just created
-export DJ_DB_USER=tom # this is likely the user you use to login to your computer
-export DJ_DB_PASSWORD=root
-export DJ_DB_HOST=docker.for.mac.localhost # special docker set up
-export DJ_DB_PORT=5432
-export DJ_SECRET_KEY=+cg9iso$a55f3ay&)pdg3k&=lq_c*55j7oyuib=a(pi#2$oj^0
+export DJANGO_ENV=dev
+export DJANGO_DB_NAME=wilbur # database you just created
+export DJANGO_DB_USER=tom # this is likely the user you use to login to your computer
+export DJANGO_DB_PASSWORD=root
+export DJANGO_DB_HOST=docker.for.mac.localhost # special docker set up
+export DJANGO_DB_PORT=5432
+export DJANGO_SECRET_KEY=+cg9iso$a55f3ay&)pdg3k&=lq_c*55j7oyuib=a(pi#2$oj^0
 
 # PLAID APP KEYS
 
