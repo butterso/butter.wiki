@@ -15,7 +15,7 @@ General AWS:
 
 Other:
 
--   [Generating a production certificate with Let's Encrypt & ZeroSSL](https://zerossl.com)
 -   [Certificates for localhost](https://letsencrypt.org/docs/certificates-for-localhost/)
 -   [Make Chrome Accept a Self-Signed Certificate (on OSX)](https://www.accuweaver.com/2014/09/19/make-chrome-accept-a-self-signed-certificate-on-osx/)
 -   [Plaid Dev Environment](https://dashboard.plaid.com/overview/development)
+-   [Working with Submodules](https://github.blog/2016-02-01-working-with-submodules/)
