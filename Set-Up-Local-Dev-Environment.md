@@ -84,4 +84,6 @@ c4be8e628d86        wilbur_web          "uwsgi --ini uwsgi.i…"   7 seconds ago
 
 And access the [admin site](https://api.wilbur.local/admin) or the actual site, [`wilbur.local`](https://wilbur.local/).
 
-Chrome (or another browser) might block you from the site. Once you [accept the self-signed certificate](https://github.com/tmm/tmm.github.io/blob/e1a673aab9fdcaa4889195db4dc1de59de123b82/blog/_posts/2018-05-21-certificates-for-localhost.md) [through keychain](https://www.accuweaver.com/2014/09/19/make-chrome-accept-a-self-signed-certificate-on-osx/), you should be all set.
+🎉
+
+(Your browser might block you from the site. Once you [accept the self-signed certificate](https://github.com/tmm/tmm.github.io/blob/e1a673aab9fdcaa4889195db4dc1de59de123b82/blog/_posts/2018-05-21-certificates-for-localhost.md) [through keychain](https://www.accuweaver.com/2014/09/19/make-chrome-accept-a-self-signed-certificate-on-osx/), you should be all set.)
