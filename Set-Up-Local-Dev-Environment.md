@@ -86,4 +86,4 @@ And access the [admin site](https://api.wilbur.local/admin) or the actual site, 
 
 🎉
 
-(Your browser might block you from the site. Once you [accept the self-signed certificate](https://github.com/tmm/tmm.github.io/blob/e1a673aab9fdcaa4889195db4dc1de59de123b82/blog/_posts/2018-05-21-certificates-for-localhost.md) [through keychain](https://www.accuweaver.com/2014/09/19/make-chrome-accept-a-self-signed-certificate-on-osx/), you should be all set.)
+(If your browser blocks you from navigating to the site, you should only need to [accept the self-signed certificate](https://github.com/tmm/tmm.github.io/blob/e1a673aab9fdcaa4889195db4dc1de59de123b82/blog/_posts/2018-05-21-certificates-for-localhost.md) [through keychain](https://www.accuweaver.com/2014/09/19/make-chrome-accept-a-self-signed-certificate-on-osx/).)
