@@ -2,6 +2,7 @@ Docker & ECS:
 
 -   [Take Containers From Development To Amazon ECS](https://docs.bitnami.com/aws/how-to/ecs-rds-tutorial/)
 -   [Docker for Beginners](https://docker-curriculum.com)
+-   [circleci: Deploying to AWS ECR/ECS](https://circleci.com/docs/2.0/ecs-ecr/)
 
 Django REST Framework:
 
