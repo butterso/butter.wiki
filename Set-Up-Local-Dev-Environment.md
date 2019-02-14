@@ -34,8 +34,6 @@ export PLAID_ENV=sandbox
 
 # REACT APP KEYS
 export REACT_APP_NGROK_ID=1b2ee782
-export REACT_APP_PLAID_ENV=sandbox
-export REACT_APP_PLAID_PUBLIC_KEY=5f198adbdf5da4ff3be8da6ecaad58
 
 # LETS ENCRYPT CERTIFICATE PATHS
 
@@ -58,7 +56,7 @@ Update `/etc/hosts` by adding:
 Snag the repo, start Docker, and build the containers:
 
 ```bash
-> git clone https://github.com/tmm/wilbur.git
+> git clone --recursive https://github.com/tmm/wilbur.git # grabs git submodules too
 > cd wilbur
 > docker-compose build
 ```
@@ -70,9 +68,10 @@ Apply database migrations, create superuser, and generate static files (for admi
 > docker-compose run api python manage.py migrate
 > docker-compose run api python manage.py createsuperuser
 > docker-compose run api python manage.py collectstatic
+> docker stop $(docker ps -a -q) && docker rm $(docker ps -a -q) # stop and remove all running containers
 ```
 
-If everything worked as planned, you should be able to `docker-compose up` and access the admin app.
+If everything worked as planned, you should be able to `docker-compose up` and access everything.
 
 ```bash
 > docker-compose up -d
@@ -83,4 +82,6 @@ f427d34b5351        wilbur_api          "uwsgi --ini uwsgi.i…"   7 seconds ago
 c4be8e628d86        wilbur_web          "uwsgi --ini uwsgi.i…"   7 seconds ago       Up 6 seconds            5000/tcp                                   web
 ```
 
-At this point, you can check out the [admin site](https://api.wilbur.local/admin) or the actually [site](https://wilbur.local/). Chrome (or whatever browser you are using) might block you from the site. Once you [accept the self-signed certificate](https://github.com/tmm/tmm.github.io/blob/e1a673aab9fdcaa4889195db4dc1de59de123b82/blog/_posts/2018-05-21-certificates-for-localhost.md) [through keychain](https://www.accuweaver.com/2014/09/19/make-chrome-accept-a-self-signed-certificate-on-osx/), you should be all set.
+At this point, you can check out the [admin site](https://api.wilbur.local/admin) or the actual [site](https://wilbur.local/).
+
+Chrome (or another browser) might block you from the site. Once you [accept the self-signed certificate](https://github.com/tmm/tmm.github.io/blob/e1a673aab9fdcaa4889195db4dc1de59de123b82/blog/_posts/2018-05-21-certificates-for-localhost.md) [through keychain](https://www.accuweaver.com/2014/09/19/make-chrome-accept-a-self-signed-certificate-on-osx/), you should be all set.
