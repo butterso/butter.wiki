@@ -35,8 +35,9 @@ export PLAID_ENV=sandbox
 # REACT APP KEYS
 export REACT_APP_NGROK_ID=1b2ee782
 
-# LETS ENCRYPT CERTIFICATE PATHS
+# NGINX
 
+export NGINX_ENV=dev
 export SSL_CERTIFICATE=/etc/nginx/certs/local/wilbur.crt
 export SSL_CERTIFICATE_KEY=/etc/nginx/certs/local/wilbur.key
 ```
