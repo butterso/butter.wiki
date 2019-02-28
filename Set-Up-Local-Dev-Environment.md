@@ -37,7 +37,6 @@ export REACT_APP_NGROK_ID=1b2ee782
 
 # NGINX
 
-export NGINX_ENV=dev
 export SSL_CERTIFICATE=/etc/nginx/certs/wilbur.crt
 export SSL_CERTIFICATE_KEY=/etc/nginx/certs/wilbur.key
 ```
