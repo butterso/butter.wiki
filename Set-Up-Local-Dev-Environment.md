@@ -38,8 +38,8 @@ export REACT_APP_NGROK_ID=1b2ee782
 # NGINX
 
 export NGINX_ENV=dev
-export SSL_CERTIFICATE=/etc/nginx/certs/local/wilbur.crt
-export SSL_CERTIFICATE_KEY=/etc/nginx/certs/local/wilbur.key
+export SSL_CERTIFICATE=/etc/nginx/certs/wilbur.crt
+export SSL_CERTIFICATE_KEY=/etc/nginx/certs/wilbur.key
 ```
 
 If `nginx/certs/local` is empty, you need to generate a self-signed certificate.
