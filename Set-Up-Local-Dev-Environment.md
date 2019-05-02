@@ -73,13 +73,13 @@ If everything worked as planned, you can fire everything up with `docker-compose
     f427d34b5351        butter_api          "uwsgi --ini uwsgi.i…"   7 seconds ago       Up 6 seconds            8000/tcp                                   api
     c4be8e628d86        butter_web          "uwsgi --ini uwsgi.i…"   7 seconds ago       Up 6 seconds            5000/tcp                                   web
 
-And access the [admin site](https://api.butter.local/a/) or the actual site, `[butter.local](https://butter.local/)`.
+And access the [admin site](https://api.butter.local/a/) or the actual site, [`butter.local`](https://butter.local/).
 
 🎉
 
 If your browser blocks you from navigating to the site, you need to add `butter.crt` to System keychain (using [keychain.app](https://www.accuweaver.com/2014/09/19/make-chrome-accept-a-self-signed-certificate-on-osx/)) and set `Get Info > Trust > Secure Sockets Layer (SSL)` to `Always Trust`.
 
-You can also grab the certificate for use with `[cURL](https://curl.haxx.se/)`:
+You can also grab the certificate for use with [`cURL`](https://curl.haxx.se/):
 
     > echo quit | openssl s_client -showcerts -servername butter.local -connect butter.local:443 > nginx/certs/dev/butter.pem
     > curl --cacert nginx/certs/dev/butter.pem https://api.butter.local/v1/
