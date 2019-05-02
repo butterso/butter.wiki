@@ -47,4 +47,4 @@ Add `butter.pem` and `butter.pub` from 1password to the root directory. Then, ac
     > pyenv activate budget
     (budget) > terraform init && terraform apply
 
-Add `[butter.so](http://butter.so)` to [Mailgun](https://www.mailgun.com/) and add DNS records to Cloudflare.
+Add [`butter.so`](http://butter.so) to [Mailgun](https://www.mailgun.com/) and add DNS records to Cloudflare.
