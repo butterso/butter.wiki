@@ -1,4 +1,4 @@
-Clone the `[terraform](https://github.com/butterso/terraform)` repository:
+Clone the [`terraform`](https://github.com/butterso/terraform) repository:
 
     > git clone https://github.com/butterso/terraform.git
     > cd terraform
