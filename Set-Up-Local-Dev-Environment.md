@@ -52,7 +52,7 @@ Update `/etc/hosts` by adding:
 
 Snag the repo, start Docker, and build the containers:
 
-    > git clone --recursive https://github.com/tmm/butter.git # grabs git submodules too
+    > git clone --recursive https://github.com/butterso/butter.git # grabs git submodules too
     > cd butter
     > docker-compose build
 
